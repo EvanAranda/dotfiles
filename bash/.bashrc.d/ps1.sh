@@ -1,0 +1,2 @@
+# Customize the terminal prompt
+export PS1="\[\e[38;5;39m\]\u\[\e[38;5;81m\]@\[\e[38;5;77m\]\h \[\e[38;5;226m\]\w \[\033[0m\]\n$ "

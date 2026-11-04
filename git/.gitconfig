@@ -1,0 +1,7 @@
+[user]
+	email = evanaranda@pm.me
+	name = Evan Aranda
+[core]
+	editor = nvim
+[alias]
+  amend = commit --amend --no-edit
