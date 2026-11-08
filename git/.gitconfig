@@ -5,3 +5,4 @@
 	editor = nvim
 [alias]
   amend = commit --amend --no-edit
+  graph = log --graph --oneline
