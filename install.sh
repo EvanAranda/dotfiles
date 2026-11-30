@@ -23,7 +23,7 @@ link() {
     mv "$dst" "$dst.bak"
   fi
 
-  ln -s "$src" "$dst"
+  ln -sf "$src" "$dst"
 
   printf "Linked %s -> %s\n" "$dst" "$src"
 }
@@ -42,3 +42,9 @@ link "$dotfiles/ripgrep/.ripgreprc" \
 
 link "$dotfiles/tmux/.tmux.conf" \
      "$HOME/.tmux.conf"
+
+link "$dotfiles/opencode/opencode.jsonc" \
+     "$HOME/.config/opencode/opencode.jsonc"
+
+link "$dotfiles/opencode/cli.json" \
+     "$HOME/.config/opencode/cli.json"

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "shell": "/bin/bash",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+  "default_agent": "plan",
+  "update": "notify",
+  // Define rules that allow, deny, or ask before an agent uses a tool on a matching resource
+  "permissions": [ ],
+  "compaction": {
+    "auto": true,
+    "prune": true,
+    "buffer": "50%",             // threshold above which compaction occurs
+    "keep": { "tokens": 15000 }  // recent conversation kept beside the summary
+  },
+  "plugins": [
+  ]
+}
