@@ -89,8 +89,20 @@ require("mason-lspconfig").setup({
 		"vtsls",
 		"basedpyright",
 		"ruff",
+		"beancount",
 	},
 })
+
+local mason_registry = require("mason-registry")
+mason_registry.refresh(function()
+	local ensure_installed = { "prettier", "stylua", "mbake", "shfmt" }
+	for _, name in ipairs(ensure_installed) do
+		local ok, pkg = pcall(mason_registry.get_package, name)
+		if ok and not pkg:is_installed() then
+			pkg:install()
+		end
+	end
+end)
 
 vim.keymap.set("n", "<leader>gl", vim.diagnostic.open_float)
 
