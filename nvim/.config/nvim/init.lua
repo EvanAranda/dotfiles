@@ -164,6 +164,7 @@ conform.setup({
 		html = { "prettierd" },
 		markdown = { "prettierd" },
 		python = { "ruff_format" },
+		make = { "bake" },
 	},
 })
 
